@@ -10,17 +10,17 @@
 *	_Pablo Lobeto_
 
 ## Decisions taken:
-_*	_Use of Typescript, members of the front-end team must look at React and Angular to take a decision next meeting about which framework use__
-_*	Use of node_
-_*	Use of Mongo BD_
-_*	Front-End Team:Jaime,Álvaro y Carolina_
-_*	Back-End Team:Pablo y Miguel_
-_*	Database management:Pablo_
-_*	Full-Stack:Carlos_
-_*	Github flow Strategy_
+*	_Use of Typescript, members of the front-end team must look at React and Angular to take a decision next meeting about which framework use_
+*	_Use of node_
+*	_Use of Mongo BD_
+*	_Front-End Team:Jaime,Álvaro y Carolina_
+*	_Back-End Team:Pablo y Miguel_
+*	_Database management:Pablo_
+*	_Full-Stack:Carlos_
+*	_Github flow Strategy_
 
 ## Actions to do:
-_*	Check technologies selected,specially those members who are most unfamiliar with them _
-_*	Members added as colaborators_
-_*	Sincronize with github individually_
+*	_Check technologies selected,specially those members who are most unfamiliar with them _
+*	_Members added as colaborators_
+*	_Sincronize with github individually_
 
