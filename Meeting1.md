@@ -2,12 +2,12 @@
 ## 30/01/24--12:20--lab15
 
 ## Members:
-_*	Carolina Barrios_
-_*	Jaime Loredo_
-_*	Álvaro Ibañez_
-_*	Carlos Pelazas_
-_*	Miguel Estapé_
-_*	Pablo Lobeto_
+*	_Carolina Barrios_
+*	_Jaime Loredo_
+*	_Álvaro Ibañez_
+*	_Carlos Pelazas_
+*	_Miguel Estapé_
+*	_Pablo Lobeto_
 
 ## Decisions taken:
 _*	_Use of Typescript, members of the front-end team must look at React and Angular to take a decision next meeting about which framework use__
