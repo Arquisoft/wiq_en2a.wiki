@@ -1,6 +1,6 @@
 # 2nd Meeting	
 
-##>  06/02/24-12:18		lab15
+## 06/02/24--12:18--lab15
 
 ## Members:
 *	_Carolina Barrios_
