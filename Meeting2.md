@@ -10,6 +10,9 @@
 *	_Miguel Estapé_
 *	_Pablo Lobeto_
 
+## Actions done:
+*	_Colaborators added to the project_
+
 ## Decisions taken:
 *	_Use of ReactJs and TypeScript decided and confirmed for the frontEnd_
 *	_Use of NodeJs and Express decided and confirmed for the BackEnd_
