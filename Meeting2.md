@@ -1,6 +1,6 @@
-##2nd Meeting	06/02/24-12:18		lab15
+# 2nd Meeting	06/02/24-12:18		lab15
 
-#Members:
+## Members:
 *	_Carolina Barrios_
 *	_Jaime Loredo_
 *	_Álvaro Ibañez_
@@ -8,12 +8,12 @@
 *	_Miguel Estapé_
 *	_Pablo Lobeto_
 
-#Decisions taken:
+## Decisions taken:
 *	_Use of ReactJs and TypeScript decided and confirmed for the frontEnd_
 *	_Use of NodeJs and Express decided and confirmed for the BackEnd_
 
 
-#Actions to do:
+## Actions to do:
 *	_Elaborate general diagram of the architecture with mermaid_
 *	_Elaborate diagram of the Wikidata API implementation into the app_
 *	_Question schemes_
