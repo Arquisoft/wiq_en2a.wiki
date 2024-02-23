@@ -1,6 +1,6 @@
 # Welcome to the wiq_en2a wiki!
 
-This are the members of the team:
+These are the members of the team:
 * Carolina Barrios
 * Jaime Loredo
 * Álvaro Ibañez
