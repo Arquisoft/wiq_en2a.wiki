@@ -1,20 +1,17 @@
-"# <Meeting number> Meeting
+"# <Meeting number> Meeting"
 
-##<Date><Place:laboratory,online...>
+"##<Date><Place:laboratory,online...>"
 
-## Members:
-*	_<Member>_
-*	_<Member>_
-*	_<Member>_
+"## Members:"
+"*	_<Member>_"
+"*	_<Member>_"
+"*	_<Member>_"
 
-## Actions done:
-*	_<action done>_
+"## Actions done:"
+"*	_<action done>_"
 
-## Decisions taken:
-*	_<decision taken>_
+"## Decisions taken:"
+"*	_<decision taken>_"
 
-
-
-## Actions to do:
-*	_<action to do>_
-"
+"## Actions to do:"
+"*	_<action to do>_"
