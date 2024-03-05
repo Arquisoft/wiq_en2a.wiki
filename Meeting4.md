@@ -1,4 +1,4 @@
-# 4rd Meeting
+# 4º Meeting
 ### Members: 
 * _Carolina Barrios_
 * _Jaime Loredo_
