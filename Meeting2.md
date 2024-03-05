@@ -1,4 +1,4 @@
-# 2nd Meeting	
+# 2º Meeting	
 
 ## 06/02/2024 | Classroom meeting | 12:18
 
