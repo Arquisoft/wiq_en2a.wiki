@@ -7,7 +7,7 @@
 * Miguel Estapé
 * Carolina Barrios
 ## Actions done:
-We solved some of the group members doubts about errors that arose over the week and then scheduled the different steps of the development process to optimize our time usage prior to the first prototype delivery.
+We solved some of the group members doubts about errors that arose over the week. Then, we scheduled the different steps of the development process to optimize our time usage prior to the first prototype delivery.
 ## Scheduled tasks:
 * Carolina Barrios - Tuesday - Navigation
 * Jaime Loredo - Thursday - Game view
