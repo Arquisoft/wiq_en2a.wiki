@@ -1,12 +1,12 @@
 # Welcome to the wiq_en2a wiki!
 
 ## These are the members of the team:
-* Carolina Barrios
-* Jaime Loredo
-* Álvaro Ibañez
-* Carlos Pelazas
-* Miguel Estapé
-* Pablo Lobeto
+* _Carolina Barrios_
+* _Jaime Loredo_
+* _Álvaro Ibañez_
+* _Carlos Pelazas_
+* _Miguel Estapé_
+* _Pablo Lobeto_
 
 ## Information about meetings:
 * [Meeting 1](https://github.com/Arquisoft/wiq_en2a/wiki/Meeting1)
@@ -15,3 +15,4 @@
 * [Meeting 4](https://github.com/Arquisoft/wiq_en2a/wiki/Meeting4)
 * [Meeting 5](https://github.com/Arquisoft/wiq_en2a/wiki/Meeting5)
 * [Meeting 6](https://github.com/Arquisoft/wiq_en2a/wiki/Meeting6)
+* [Meeting 7](https://github.com/Arquisoft/wiq_en2a/wiki/Meeting7)
