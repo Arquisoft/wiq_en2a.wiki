@@ -1,8 +1,15 @@
-On this meeting, we mainly talked about two things:
+## 3º Meeting
 
-- We had a first version of some screens of the application, and we discussed what features needed to be done.
-- Organize the documentation work to be done for the first delivery
+### 13/02/2024 | Classroom meeting | 12:00
 
-The meeting took place Tuesday 13 of February at class.
+### Members:
+* _Pablo Lobeto_
+* _Miguel Estapé_
+* _Carlos Pelazas_
+* _Carolina Barrios_
+* _Álvaro Ibáñez_
+* _Jaime Loredo_
 
-To this meeting everyone was present.
+### Actions done:
+* We reviewed the first version of the views of the application and discussed what features should be added to them 
+* We organized the documentation work prior to the first delivery
