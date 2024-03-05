@@ -1,6 +1,6 @@
 # 5º Meeting
 
-## 27/02/2024 | 12:20 | Laboratory Room
+## 27/02/2024 | 12:20 | Classroom meeting
 
 ## Members:
 * Jaime Loredo
