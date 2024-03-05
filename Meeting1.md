@@ -1,5 +1,5 @@
 # 1º Meeting	
-## 30/01/2024 | Classroom meeting | 12:20
+## 30/01/2024 | 12:20 | Classroom meeting
 
 ## Members:
 * _Carolina Barrios_
