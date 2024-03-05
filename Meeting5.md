@@ -10,24 +10,22 @@
 * Pablo Lobeto
 
 ## Actions done:
-Mainly what we discussed in this class was the necessary implementation needed in order to have a functional application for the first delivery.
-Therefore we described actionable steps in order to implement this first version of the application.
-It will be single player, the user will be able to play with bots, score points and see his statistics.
+We discussed necessary features needed in order to have a functional application for the first delivery. Therefore, we described actionable steps in order to implement this first version of the application.
 
 ## Decisions taken:
-### For the front-end:
-* Style login page
-* Check that it doesn't exist a user with the input username when registering
-* Application routing
-* Create a game screen, having a lobby to load questions and add bots, and a the interface to play the game
-### For the back-end:
-* Finish question generator
-* Group service
+### Front-end:
+* Style the login page
+* Check that there doesn't exist a user with the input username when registering
+* Develop application routing
+* Develop the game screen, having a lobby to load questions and add bots, as well as the interface to play the game
+### Back-end:
+* Finish implementing question generation services
+* Implement the groups service
 * Managing the game (create the necessary schemas and make endpoints)
-### For the documentation:
-* Add a architectural decision of using wikidata query service
-* Make a database diagram
-* Fix current documentation
+### Documentation:
+* Add the architectural decision of using the Wikidata Query Service rather than the Wikidata API
+* Design a database diagram
+* Fix the current documentation
 
 ## Actions to do:
-Implement the tasks mentioned in "Decisions taken"
+Implement the tasks enumerated in the "decisions taken" section.
