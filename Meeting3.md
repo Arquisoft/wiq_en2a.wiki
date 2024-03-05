@@ -1,6 +1,6 @@
 ## 3º Meeting
 
-### 13/02/2024 | Classroom meeting | 12:00
+### 13/02/2024 | 12:00 | Classroom meeting
 
 ### Members:
 * _Pablo Lobeto_
