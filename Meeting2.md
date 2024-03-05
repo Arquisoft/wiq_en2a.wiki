@@ -1,6 +1,6 @@
 # 2º Meeting	
 
-## 06/02/2024 | Classroom meeting | 12:18
+## 06/02/2024 | 12:18 | Classroom meeting
 
 ## Members:
 * _Carolina Barrios_
