@@ -13,3 +13,5 @@
 * [Meeting 2](https://github.com/Arquisoft/wiq_en2a/wiki/Meeting2)
 * [Meeting 3](https://github.com/Arquisoft/wiq_en2a/wiki/Meeting3)
 * [Meeting 4](https://github.com/Arquisoft/wiq_en2a/wiki/Meeting4)
+* [Meeting 5](https://github.com/Arquisoft/wiq_en2a/wiki/Meeting5)
+* [Meeting 6](https://github.com/Arquisoft/wiq_en2a/wiki/Meeting6)
