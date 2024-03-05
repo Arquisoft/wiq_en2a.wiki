@@ -1,6 +1,6 @@
 ## 7º Meeting
 
-### 05/03/2024 | 12:00 | Classroom meeting
+### 05/03/2024 | 11:50 | Classroom meeting
 
 ### Members:
 
