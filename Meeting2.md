@@ -1,27 +1,26 @@
 # 2nd Meeting	
 
-## 06/02/24--12:18--lab15
+## 06/02/2024 | Classroom meeting | 12:18
 
 ## Members:
-*	_Carolina Barrios_
-*	_Jaime Loredo_
-*	_Álvaro Ibañez_
-*	_Carlos Pelazas_
-*	_Miguel Estapé_
-*	_Pablo Lobeto_
+* _Carolina Barrios_
+* _Jaime Loredo_
+* _Álvaro Ibañez_
+* _Carlos Pelazas_
+* _Miguel Estapé_
+* _Pablo Lobeto_
 
 ## Actions done:
-*	_Colaborators added to the project_
+We added the collaborators to the project.
 
 ## Decisions taken:
-*	_Use of ReactJs and TypeScript decided and confirmed for the frontEnd_
-*	_Use of NodeJs and Express decided and confirmed for the BackEnd_
-
+* React.js and TypeScript confirmed as technologies for the front-end side
+* Node.js and Express.js confirmed as technologie for the back-end side
 
 ## Actions to do:
-*	_Elaborate general diagram of the architecture with mermaid_
-*	_Elaborate diagram of the Wikidata API implementation into the app_
-*	_Question schemes_
-*	_Elaborate first 4 points of the Arc42 documentation_
-*	_Elaborate the views_
-*	_Modelate database_
+* Elaborate the general diagram of the architecture using Mermaid
+* Elaborate the diagram of the Wikidata API implementation within the app
+* Design question schemas
+* Complete the first 4 points of the Arc42 documentation
+* Design the application views
+* Modelate the database
