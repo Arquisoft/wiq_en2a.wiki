@@ -14,4 +14,5 @@ Decide on the tasks to do for the final delivery
 * Carlos will be in charge of the multiplayer game
 * Jaime will fix some small errors and focus on the documentation
 * Pablo and Miguel will work toguether on the documentation
+
 The idea is to have everything by sunday. Do a meeting on sunday, and finish whatever needs to be done for the delivery on tuesday
